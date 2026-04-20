@@ -111,20 +111,7 @@ static const QString kStyle =
                    "QScrollBar:vertical { background: %1; width: 6px; }"
                    "QScrollBar::handle:vertical { background: %8; min-height: 20px; }"
                    "QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }")
-        .arg(colors::BG_BASE())        // %1
-        .arg(colors::BG_RAISED())      // %2
-        .arg(colors::AMBER())          // %3
-        .arg(colors::TEXT_PRIMARY())   // %4
-        .arg(colors::TEXT_SECONDARY()) // %5
-        .arg(colors::POSITIVE())       // %6
-        .arg(colors::BG_SURFACE())     // %7
-        .arg(colors::BORDER_DIM())     // %8
-        .arg(colors::BORDER_BRIGHT())  // %9
-        .arg(colors::AMBER_DIM())      // %10
-        .arg(colors::TEXT_DIM())       // %11
-        .arg(colors::BG_HOVER())       // %12
-        .arg(colors::CYAN())           // %13
-        .arg(colors::NEGATIVE())       // %14
+        .arg(colors::BG_BASE()).arg(colors::BG_RAISED()).arg(colors::AMBER()).arg(colors::TEXT_PRIMARY()).arg(colors::TEXT_SECONDARY()).arg(colors::POSITIVE()).arg(colors::BG_SURFACE()).arg(colors::BORDER_DIM()).arg(colors::BORDER_BRIGHT()).arg(colors::BG_HOVER()).arg(colors::AMBER_DIM()).arg(colors::TEXT_DIM()).arg(colors::CYAN()).arg(colors::NEGATIVE());           // %13
     ;
 
 // ── Trading symbols ─────────────────────────────────────────────────────────
